@@ -1,80 +1,61 @@
-# GreenLeaf Snacks & Beverages – Sales Analytics
+# GreenLeaf Sales Analysis Dashboard
 
-## 1. Project Overview
+## Project Overview
+GreenLeaf Sales Analysis is an Excel-based data analytics project designed to analyze sales performance, revenue trends, product returns, and business targets. An interactive dashboard presents key business insights to support data-driven decisions.
 
-This project focuses on analysing sales, returns and salesperson performance for GreenLeaf Snacks & Beverages Distributors Pvt. Ltd.
+## Objectives
+- Analyze overall sales and revenue performance.
+- Track yearly sales growth.
+- Evaluate product return rates and return values.
+- Monitor delivery performance.
+- Compare sales performance against business targets.
 
-The main objective is to clean the sales dataset, calculate important business metrics, identify sales trends and create an interactive Excel dashboard to support business decisions.
-
-## 2. Business Problem
-
-The company maintains sales, returns and sales targets in separate sheets. This makes it difficult to track sales performance, product returns and salesperson incentives.
-
-This project aims to provide a clear and reliable view of business performance using Excel data analytics.
-
-## 3. Dataset Details
-
-The dataset contains the following sheets:
-
-- Orders – Sales transaction details.
-- Retailers – Retailer information.
-- SKUs – Product information.
-- Salespersons – Sales team details.
-- Returns – Product return information.
-- Sales_Targets – Monthly sales targets.
-- Incentive_Slabs – Incentive percentage details.
-- Retailer_Feedback – Customer feedback and ratings.
-
-Data period: January 2024 – December 2025.
-
-## 4. Tools and Technologies
-
+## Tools & Technologies
 - Microsoft Excel
+- Data Cleaning
 - Excel Formulas
-- PivotTables
-- PivotCharts
-- Excel Dashboard
-- Git and GitHub
+- PivotTables and PivotCharts
+- Interactive Dashboard
+- Data Analysis and Visualization
 
-## 5. Project Workflow
-
-1. Understand the business requirements.
-2. Explore and understand the dataset.
-3. Clean missing and duplicate values.
-4. Standardise data formats.
-5. Calculate sales and return values.
-6. Analyse sales performance using PivotTables.
-7. Create charts and an interactive dashboard.
-8. Prepare business insights and recommendations.
-
-## 6. Key Performance Indicators (KPIs)
-
-- Net Sales
-- Return Value
+## Key Performance Indicators (KPIs)
 - Net Sales After Returns
-- Return Rate
-- Gross Margin
-- Year-on-Year Sales Growth
-- Target Achievement
-- Incentive Payout
+- Year-over-Year (YoY) Growth %
+- Return Rate %
 - Average Delivery Days
+- 2025 Target Achievement %
 
-## 7. Expected Deliverables
+## Dashboard Features
+- Sales performance overview
+- Year-wise revenue analysis
+- Return analysis
+- Delivery performance tracking
+- KPI summary
+- Interactive charts and visualizations
 
-- Cleaned dataset
-- Data cleaning log
-- Sales analysis
-- KPI calculations
-- PivotTables and charts
-- Excel management dashboard
-- Business findings and recommendations
+## Project Workflow
+1. Data collection and understanding
+2. Data cleaning and preparation
+3. Data integration
+4. Revenue and return calculations
+5. PivotTable creation
+6. KPI calculation
+7. Dashboard development
+8. Business insights and reporting
 
-## 8. Project Status
+## Project Files
+- `GreenLeaf_Dashboard_Styled.xlsx` – Final Excel dashboard
+- `GreenLeaf_Dashboard_Report.docx` – Project documentation
+- `README.md` – Project overview and details
 
-Currently working on data exploration and data cleaning.
+## Learning Outcomes
+- Improved Excel data analysis skills.
+- Learned to create PivotTables and PivotCharts.
+- Developed an interactive business dashboard.
+- Gained experience in KPI tracking and business reporting.
 
----
+## Author
+**Yalini C**
 
-**Project:** GreenLeaf Sales Analytics  
-**Domain:** Data Analytics  
-**Role:** Data Analyst
+- LinkedIn: https://linkedin.com/in/yalini-chandirasekaran/
+- GitHub: https://github.com/yalinic09
